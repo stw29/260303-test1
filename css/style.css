@@ -1,0 +1,91 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+body{font-family: "Orbitron", sans-serif;background: url(../imgs/m1-3.JPG) left center no-repeat; background-size: cover; color: #666;}
+
+.header{max-width: 1180px; margin: 0 auto; height: 120px; width: 95%;}
+.gnb{display: flex; justify-content: flex-end; height: 50px; align-items: center; font-size: 12px; color: #1a7000; font-weight: bold;}
+.gnb>li{margin:0 10px;}
+
+.wrap{display: flex; justify-content: space-between; height: 70px; align-items: flex-end;}
+.logo img{width: 100%; height: 100%; display: flex; justify-content: center; align-items: center;}
+
+.menu{display: flex;}
+.menu>li{line-height: 55px; font-weight: bold; color: #1a7000;}
+.menu>li>a{display: block; padding:0 30px;}
+.menu>li>a:hover{background-color: #1a7000; color: #fff;}
+
+.main{height: calc(100vh - 120px); position: relative;}
+.main>a img{width: 100%; height: 100%; opacity: 0.6;}
+.main_title{position: absolute; color: #1a7000; top: 30%; max-width: 1180px; left: 0; right: 0; margin: auto; width: 95%;}
+.main_title>h1{font-size: 100px;}
+.main_title>p{color: #1a7000d8;}
+.main_title>a{display: block; border: 1px solid #1a7000; width: 30%; line-height: 30px; text-align: center; font-size: 12px;} 
+.main_title>a:hover{background-color: red; color: #fff;}
+
+.contents{width: 95%; max-width: 1180px; margin: 200px auto;}
+.contents>h1{text-align: center; color: #1a7000; font-weight: bold;}
+.characters{display: flex; justify-content: space-between; align-items: center; margin-top: 50px; }
+.characters>li{margin-bottom: 150px;}
+.characters>li>a{display: block;}
+.characters>li img{width: 180px; height: 180px; border-radius: 50px;}
+.characters>li p{color: #1a7000; font-size: 13px; text-align: center; font-weight: bold;}
+
+.contents>h1{text-align: center; color: #1a7000; font-weight: bold; margin-top: 100px;}
+.goods{display: flex; margin-top: 50px; justify-content: space-between;}
+.goods>li{width: 23%;}
+.goods>li>a{display: block;}
+.goods>li>a img{width: 100%; height: 100%;} 
+.goods>li>a h4{margin: 20px 0; color: #1a7000; font-weight: bold;}
+.goods>li>a p{color: #888; font-size: 13px; margin: 10px 0;}
+
+.footer{background-color: #1a7000; color: #FFF; padding: 100px 0;}
+.inner{width: 95%; max-width: 1180px; margin: 0 auto;}
+.f_top{display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #888;}
+.footer .logo{font-size: 30px;}
+.f_menu{display: flex;}
+.f_menu>li{margin-left: 25px; font-size: 15px;}
+.copyright{padding-top: 20px; font-size: 13px;}
+
+
+@media all and (max-width:1024px){
+ .header{height: 70px; width: 100%; padding:0 2.5%; box-sizing: border-box; background-color: rgba(255,255,255,0.7); position: fixed; z-index: 10;}
+ .gnb,.menu{display: none;}
+ .m_btn{width: 70px; height: 70px; display: flex; flex-direction: column; justify-content: center; align-items: center; background: none;}
+ .m_btn>span{width: 30px; border-top: 2px solid #333; margin: 3px 0;}
+
+ .m_nav{position: absolute; top: 70px; background-color: rgba(255,255,255,0.9); width: 100%; left: 0;}
+ .m_menu>li>a{display: block; line-height: 40px; text-align: center; border-bottom: 1px solid #ddd;}
+
+  .m_gnb{display: flex; flex-wrap: wrap; justify-content: space-evenly; border-bottom: 1px solid #ddd;}
+  .m_gnb>li>a{display: block; line-height: 40px; padding: 0 15px;}
+
+ .main{height: calc(100vh - 70px); top: 70px;}
+ .main_title{text-align: center;}
+ .main_title>h1{font-size: 10vw;}
+ .main_title>a{margin-left: auto; margin-right: auto;}
+
+ .characters{flex-wrap: wrap; justify-content: space-evenly;}
+ .characters>li{width: 45%; margin-bottom: 30px;}
+ 
+ .goods{flex-wrap: wrap; justify-content: space-evenly;}
+ .goods>li{width: 45%; margin-bottom: 30px;}
+
+}
+
+@media all and (max-width:560px){
+ .characters>li{width: 50%; margin-bottom: 40px;}
+ .characters>li>a img{height: 200px; margin: 0 25px;}
+
+ .goods>li{width: 45%; margin-bottom: 40px;}
+ .goods>li>a img{height: 200px;}
+ 
+ .footer{padding: 50px 0;}
+ .f_top{flex-direction: column; padding-bottom: 20px;}
+ .f_menu{margin-top: 20px;}
+ .f_menu>li{font-size: 10px; text-align: center;}
+ .copyright{text-align: center;}
+}
+
+@media all and (min-width:1025px){
+ .mobile{display: none;}
+}
