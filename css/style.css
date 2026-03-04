@@ -66,6 +66,7 @@ body{font-family: "Orbitron", sans-serif;background: url(../imgs/m1-3.JPG) left 
 
  .characters{flex-wrap: wrap; justify-content: space-evenly;}
  .characters>li{width: 45%; margin-bottom: 30px;}
+ .characters>li>a{display: block; text-align: center;}
  
  .goods{flex-wrap: wrap; justify-content: space-evenly;}
  .goods>li{width: 45%; margin-bottom: 30px;}
@@ -88,4 +89,5 @@ body{font-family: "Orbitron", sans-serif;background: url(../imgs/m1-3.JPG) left 
 
 @media all and (min-width:1025px){
  .mobile{display: none;}
+
 }
